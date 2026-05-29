@@ -75,7 +75,7 @@
     "@adonisjs/vite": "4.0.0",
     "@chonkiejs/core": "0.0.7",
     "@headlessui/react": "2.2.9",
-    "@inertiajs/react": "2.3.13",
+    "@inertiajs/react": "3.3.0",
     "@markdoc/markdoc": "0.5.4",
     "@openzim/libzim": "4.0.0",
     "@protomaps/basemaps": "5.7.0",

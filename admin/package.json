@@ -69,7 +69,7 @@
     "@adonisjs/lucid": "21.8.2",
     "@adonisjs/session": "7.7.1",
     "@adonisjs/shield": "8.2.0",
-    "@adonisjs/static": "1.1.1",
+    "@adonisjs/static": "2.0.1",
     "@adonisjs/transmit": "2.0.2",
     "@adonisjs/transmit-client": "1.1.0",
     "@adonisjs/vite": "4.0.0",
